@@ -8,7 +8,7 @@ _Using:_
 
 It uses an XML config file for input parameter. The XML file describe all targets, data and commands.
 (XML description see later)
-It makes a log file.
+It makes a log file. :)
 
 
 _Features:_
